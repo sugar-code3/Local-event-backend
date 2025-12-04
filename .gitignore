@@ -1,0 +1,56 @@
+# Dependency directories
+node_modules/
+vendor/
+target/
+build/
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# Build artifacts and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+dist/
+out/
+bin/
+obj/
+
+# IDE-specific files and directories
+.idea/
+.vscode/
+.vs/
+*.iml
+*.iws
+*.ipr
+*.suo
+*.user
+*.pid
+.DS_Store # macOS specific
+Thumbs.db # Windows specific
+
+# Operating System generated files
+.DS_Store
+ehthumbs.db
+Icon?
+Thumbs.db
+
+# Test coverage reports
+coverage/
+.nyc_output/
+
+# Editor config files
+.editorconfig
+
+# Sensitive information (e.g., database credentials, API keys)
+# It is recommended to use environment variables for these, but if files are used,
+# ensure they are explicitly listed here.
+config.json
+secrets.yaml
+
+# Custom ignorable files
+# Add any other files or directories specific to your project that should be ignored.
